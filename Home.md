@@ -6,6 +6,8 @@ https://barionleg.github.io/e_speech-ock/index.html
 
 ![image](https://github.com/user-attachments/assets/4a6c2f9f-aa31-4963-9107-c48f5a2412cb)
 
+https://freetts.com/text-to-speech
+
 
 https://github.com/barionleg/e_speech-ock/releases/tag/1.52.0
 
