@@ -1,6 +1,8 @@
 [Welcome to the mbrola-voices wiki!
 ](https://github.com/aibolem/mbrola-voices/wiki/Home)
 
+M_brola_uRis [Rayon lumineuxვи](https://fr.wikipedia.org/wiki/Rayon_lumineux)
+
 https://github.com/aibolem/mbrola-voices/wiki
 
 # MBROLA voices database
