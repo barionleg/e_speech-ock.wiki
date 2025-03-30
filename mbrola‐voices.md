@@ -14,6 +14,10 @@ https://espeak.sourceforge.net/mbrola.html
 
 https://web.archive.org/web/20120428001643/http://www.tcts.fpms.ac.be/synthesis/mbrola/mbrcopybin.html
 
+![image](https://github.com/user-attachments/assets/44addd2a-84c6-4093-b9ea-44c27f23af73)
+![image](https://github.com/user-attachments/assets/8f09dff7-7c8e-4125-b7f4-5a7b53a7b873)
+
+
 https://web.archive.org/web/20120423063942/http://www.tcts.fpms.ac.be/synthesis/mbrola/mbrolatools.html
 
 ![image](https://github.com/user-attachments/assets/0c4aaf62-a190-4f8c-8796-15216d75efdd)
