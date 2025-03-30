@@ -3,6 +3,8 @@
 
 M_brola_uRis [Rayon lumineuxვи](https://fr.wikipedia.org/wiki/Rayon_lumineux)
 
+https://ru.wikipedia.org/wiki/Световой_луч
+
 https://github.com/aibolem/mbrola-voices/wiki
 
 # MBROLA voices database
