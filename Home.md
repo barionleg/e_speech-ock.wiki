@@ -96,6 +96,10 @@ http://www.kirshenbaum.net/IPA/ascii-ipa.pdf®
 
 uR. = .ru: https://barionleg.github.io/e_speech-ock/uR_ascii-ipa.pdf
 
+![image](https://github.com/user-attachments/assets/82f1bbd7-a79d-4ad9-9ccf-6f14580c4146)
+
+
 en :  https://barionleg.github.io/e_speech-ock/ascii-ipa.pdf
 
+![image](https://github.com/user-attachments/assets/2e3720cc-38b5-4d98-95ab-2a2757c3f58b)
 
