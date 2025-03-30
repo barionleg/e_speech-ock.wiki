@@ -3,9 +3,21 @@
 
 M_brola_uRis [Rayon lumineuxვи](https://fr.wikipedia.org/wiki/Rayon_lumineux)
 
-https://ru.wikipedia.org/wiki/Световой_луч
-
 https://github.com/aibolem/mbrola-voices/wiki
+
+https://github.com/aibolem/mbrola-voices/releases/edit/3.5
+
+https://espeak.sourceforge.net/mbrola.html
+
+![image](https://github.com/user-attachments/assets/e3bd47cc-f8da-46f4-9230-b54f3c520a07)
+
+
+https://web.archive.org/web/20120428001643/http://www.tcts.fpms.ac.be/synthesis/mbrola/mbrcopybin.html
+
+https://web.archive.org/web/20120423063942/http://www.tcts.fpms.ac.be/synthesis/mbrola/mbrolatools.html
+
+![image](https://github.com/user-attachments/assets/0c4aaf62-a190-4f8c-8796-15216d75efdd)
+
 
 # MBROLA voices database
 
