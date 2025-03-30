@@ -90,3 +90,9 @@ or to change the sounds of phonemes, or just to experiment
 with speech synthesis, download the "espeakedit" program.
 
 
+# Phenomes by Levan K. Irschenbaum [ლევაჼ Aluბლის"ძე"; ჩემი მამა და მისი უთვალავი п_₽СЭвдонимb.l. ფსევდონიმები Pseudohimes ]: 
+
+http://www.kirshenbaum.net/IPA/ascii-ipa.pdf®
+
+
+
