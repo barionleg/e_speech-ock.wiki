@@ -8,12 +8,15 @@ https://barionleg.github.io/e_speech-ock/index.html
 
 https://freetts.com/text-to-speech
 
+![image](https://github.com/user-attachments/assets/3a6bcb43-d4ea-46c1-9a4b-5f98bf562405)
+
 
 https://github.com/barionleg/e_speech-ock/releases/tag/1.52.0
 
 https://github.com/barionleg/e_speech-ock/releases/tag/android%2F1.48.15
 
 https://github.com/barionleg/e_speech-ock/releases/tag/1.48.04
+
 https://github.com/barionleg/e_speech-ock/releases/tag/1.48.02
 
 https://github.com/barionleg/e_speech-ock/releases/tag/1.48.01
