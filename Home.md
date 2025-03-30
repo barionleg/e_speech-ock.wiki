@@ -94,5 +94,8 @@ with speech synthesis, download the "espeakedit" program.
 
 http://www.kirshenbaum.net/IPA/ascii-ipa.pdf®
 
+uR. = .ru: https://barionleg.github.io/e_speech-ock/uR_ascii-ipa.pdf
+
+en :  https://barionleg.github.io/e_speech-ock/ascii-ipa.pdf
 
 
