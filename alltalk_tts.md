@@ -1,8 +1,15 @@
-[Welcome to the alltalk_tts wiki!
-](https://github.com/barionleg/alltalk_tts/wiki/Home)
+[Welcome to the alltalk_tts wiki!](https://github.com/barionleg/alltalk_tts/wiki/Home)
+
+https://barionleg.github.io/alltalk_tts/system/tts_generator/tts_generator.html
+
+![image](https://github.com/user-attachments/assets/74476a4f-4abd-4639-96a2-eb1d93539484)
 
 
-https://barionleg.github.io/alltalk_tts/system/system/openaittstest.html
+
+https://barionleg.github.io/alltalk_tts/system/openaittstest.html
+
+![image](https://github.com/user-attachments/assets/1f967e8f-49c6-4771-bca7-c2c6cc450e27)
+
 
 
 # AllTalk TTS
