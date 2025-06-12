@@ -1,6 +1,8 @@
 [Welcome to the e_speech-ock wiki!
 ](https://github.com/barionleg/e_speech-ock/wiki/Home/)
 
+lokalt:  E:/Program%20Files%20(x86)/eSpeak/docs/languages.html
+
 
 https://barionleg.github.io/e_speech-ock/index.html
 
