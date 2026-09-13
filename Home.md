@@ -1,5 +1,7 @@
-[Welcome to the e_speech-ock wiki!
-](https://github.com/barionleg/e_speech-ock/wiki/Home/)
+[Welcome to the e_speech-ock wiki!](https://github.com/barionleg/e_speech-ock/wiki/Home/)
+
+# e-books, pdf-tts, lokalt:  E:\WEBB_OFFLINE\webreadaloud
+
 
 lokalt:  E:/Program%20Files%20(x86)/eSpeak/docs/languages.html
 
