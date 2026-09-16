@@ -12,7 +12,7 @@ https://barionleg.github.io/e_speech-ock/kodbok/Diplomarbeit_Eine_Animationsplat
 https://barionleg.github.io/e_speech-ock/kodbok/emofiltInterspeech05.pdf
 
 
-https://barionleg.github.io/e_speech-ock/index.html
+https://barionleg.github.io/e_speech-ock/docs/index.html
 
 ![image](https://github.com/user-attachments/assets/4a6c2f9f-aa31-4963-9107-c48f5a2412cb)
 
